@@ -1,0 +1,1387 @@
+[
+  {
+    "id": "sunka-mr1232bs",
+    "model": "SUNKA MR1232BS",
+    "title": "12V 3.2Ah Sealed Lead-Acid (SLA) Rechargeable Battery",
+    "chemistry": "SLA",
+    "chemistry_code": "sla",
+    "voltage": 12,
+    "capacity_ah": 3.2,
+    "capacity_bucket": "3.2Ah",
+    "energy_wh": 38.4,
+    "terminal_type": "T1 (Faston Tab 4.8mm)",
+    "terminal_code": "f1",
+    "applications": [
+      "UPS Systems",
+      "Emergency Lighting",
+      "Alarms & Security Systems",
+      "Solar & Renewable Energy"
+    ],
+    "dimensions": {
+      "length_mm": 134,
+      "width_mm": 67,
+      "height_mm": 61,
+      "total_height_mm": 67,
+      "length_in": 5.28,
+      "width_in": 2.64,
+      "height_in": 2.4
+    },
+    "weight_kg": 1.25,
+    "weight_lbs": 2.76,
+    "max_discharge_current_a": 48,
+    "internal_resistance_mOhm": 30.0,
+    "operating_temp_range": {
+      "charge": "-10°C to 40°C",
+      "discharge": "-15°C to 50°C",
+      "storage": "-20°C to 40°C"
+    },
+    "cycle_life": "300 - 500 cycles at 100% DOD",
+    "certifications": [
+      "CE",
+      "UL94-HB"
+    ],
+    "image": "/static/images/products/sunka_mr1232bs.jpg",
+    "description": "SUNKA MR1232BS 12V 3.2Ah sealed lead-acid battery engineered for maintenance-free operation in UPS backup, emergency lighting, and alarm systems.",
+    "features": [
+      "High quality lead plates and advanced SLA technology",
+      "Sealed leak-proof construction - no water top-up required",
+      "Flame retardant ABS case material"
+    ],
+    "moq": 10,
+    "lead_time": "In Stock (Ships in 24 hrs)"
+  },
+  {
+    "id": "sunka-rb1245e",
+    "model": "SUNKA RB1245E",
+    "title": "12V 4.5Ah Sealed Lead-Acid Rechargeable Battery",
+    "chemistry": "SLA",
+    "chemistry_code": "sla",
+    "voltage": 12,
+    "capacity_ah": 4.5,
+    "capacity_bucket": "4.5Ah",
+    "energy_wh": 54,
+    "terminal_type": "F1 (Faston Tab 187)",
+    "terminal_code": "f1",
+    "applications": [
+      "UPS Systems",
+      "Security & Alarm Systems",
+      "Emergency Lighting"
+    ],
+    "dimensions": {
+      "length_mm": 90,
+      "width_mm": 70,
+      "height_mm": 101,
+      "total_height_mm": 107,
+      "length_in": 3.54,
+      "width_in": 2.76,
+      "height_in": 3.98
+    },
+    "weight_kg": 1.35,
+    "weight_lbs": 2.98,
+    "max_discharge_current_a": 67.5,
+    "internal_resistance_mOhm": 35.0,
+    "operating_temp_range": {
+      "charge": "-10°C to 40°C",
+      "discharge": "-15°C to 50°C",
+      "storage": "-20°C to 40°C"
+    },
+    "cycle_life": "300 - 500 cycles at 100% DOD",
+    "certifications": [
+      "CE"
+    ],
+    "image": "/static/images/products/sunka_rb1245e.jpg",
+    "description": "SUNKA RB1245E 12V 4.5Ah maintenance-free VRLA battery engineered for reliable long service life in security and emergency backup systems.",
+    "features": [
+      "Low self-discharge rate (3% per month at 25°C)",
+      "Wide operating temperature range",
+      "F1 Faston Tab 187 terminal connection"
+    ],
+    "moq": 10,
+    "lead_time": "In Stock (Ships in 24 hrs)"
+  },
+  {
+    "id": "sunka-rb670e",
+    "model": "SUNKA RB670E",
+    "title": "6V 7.0Ah Valve Regulated Lead-Acid Battery",
+    "chemistry": "SLA",
+    "chemistry_code": "sla",
+    "voltage": 6,
+    "capacity_ah": 7.0,
+    "capacity_bucket": "7Ah",
+    "energy_wh": 42,
+    "terminal_type": "F1 (Faston Tab 187)",
+    "terminal_code": "f1",
+    "applications": [
+      "UPS Systems",
+      "Alarm & Security Systems",
+      "Emergency Lighting",
+      "Solar & Renewable Energy"
+    ],
+    "dimensions": {
+      "length_mm": 151,
+      "width_mm": 34,
+      "height_mm": 94,
+      "total_height_mm": 100,
+      "length_in": 5.94,
+      "width_in": 1.34,
+      "height_in": 3.7
+    },
+    "weight_kg": 1.1,
+    "weight_lbs": 2.43,
+    "max_discharge_current_a": 105,
+    "internal_resistance_mOhm": 16.0,
+    "operating_temp_range": {
+      "charge": "-10°C to 60°C",
+      "discharge": "-20°C to 60°C",
+      "storage": "-20°C to 60°C"
+    },
+    "cycle_life": "300 - 500 cycles at 100% DOD",
+    "certifications": [
+      "CE",
+      "UL94-HB"
+    ],
+    "image": "/static/images/products/sunka_rb670e.jpg",
+    "description": "SUNKA RB670E 6V 7Ah VRLA battery featuring 16 mΩ ultra-low internal resistance for security alarms and emergency lighting panels.",
+    "features": [
+      "Valve regulated sealed maintenance-free design",
+      "Absorbent Glass Mat (AGM) electrolyte absorption",
+      "Flame retardant ABS case"
+    ],
+    "moq": 10,
+    "lead_time": "In Stock (Ships in 24 hrs)"
+  },
+  {
+    "id": "sunka-rb6100e",
+    "model": "SUNKA RB6100E",
+    "title": "6V 10Ah Sealed Lead-Acid Rechargeable Battery",
+    "chemistry": "SLA",
+    "chemistry_code": "sla",
+    "voltage": 6,
+    "capacity_ah": 10,
+    "capacity_bucket": "10Ah",
+    "energy_wh": 60,
+    "terminal_type": "On request",
+    "terminal_code": "",
+    "applications": [],
+    "dimensions": {},
+    "weight_kg": null,
+    "weight_lbs": 3.44,
+    "max_discharge_current_a": 150,
+    "internal_resistance_mOhm": 12.0,
+    "operating_temp_range": {
+      "charge": "-10°C to 60°C",
+      "discharge": "-20°C to 60°C",
+      "storage": "-20°C to 60°C"
+    },
+    "cycle_life": "300 - 500 cycles at 100% DOD",
+    "certifications": [],
+    "image": "/static/images/products/customer/20261030_120501 (1).jpg",
+    "description": "SUNKA RB6100E rechargeable sealed lead-acid battery, rated 6V and 10Ah as printed on the supplied product label. Contact MERI Industries to confirm fit, availability and application suitability.",
+    "features": [
+      "Sealed lead-acid rechargeable battery",
+      "One-year supplier warranty"
+    ],
+    "moq": null,
+    "lead_time": "Confirm availability",
+    "photo_gallery": [
+      {
+        "url": "/static/images/products/studio/rb6100e.png",
+        "rotation": 0,
+        "caption": "Studio-enhanced product image"
+      },
+      {
+        "url": "/static/images/products/customer/20261030_120501 (1).jpg",
+        "rotation": -90
+      }
+    ],
+    "photo_rotation": 0,
+    "label_specs": [
+      [
+        "Brand",
+        "SUNKA"
+      ],
+      [
+        "Model",
+        "RB6100E"
+      ],
+      [
+        "Nominal voltage",
+        "6 V"
+      ],
+      [
+        "Rated capacity",
+        "10 Ah"
+      ],
+      [
+        "Chemistry",
+        "Sealed lead-acid rechargeable battery"
+      ],
+      [
+        "Cycle charging voltage (label)",
+        "7.20–7.50 V"
+      ],
+      [
+        "Standby charging voltage (label)",
+        "6.75–6.90 V"
+      ],
+      [
+        "Maximum charging current (label)",
+        "3 A"
+      ],
+      [
+        "Dimensions, weight and terminal size",
+        "Available on request"
+      ],
+      [
+        "Warranty",
+        "6 months"
+      ]
+    ],
+    "original_photo_gallery": [
+      {
+        "url": "/static/images/products/customer/20261030_120501 (1).jpg",
+        "rotation": -90
+      }
+    ]
+  },
+  {
+    "id": "sunka-18650-2200",
+    "model": "SUNKA 18650-2200",
+    "title": "3.7V 2200mAh 18650 Rechargeable Li-ion Battery Cell",
+    "chemistry": "Lithium",
+    "chemistry_code": "lithium",
+    "voltage": 3.7,
+    "capacity_ah": 2.2,
+    "capacity_bucket": "2.2Ah",
+    "energy_wh": 8.14,
+    "terminal_type": "Button / Flat Top",
+    "terminal_code": "f1",
+    "applications": [
+      "LED Flashlights",
+      "Emergency Lighting",
+      "Solar Lighting",
+      "Power Banks",
+      "DIY Battery Packs"
+    ],
+    "dimensions": {
+      "length_mm": 65,
+      "width_mm": 18,
+      "height_mm": 18,
+      "total_height_mm": 65,
+      "length_in": 2.56,
+      "width_in": 0.71,
+      "height_in": 0.71
+    },
+    "weight_kg": 0.045,
+    "weight_lbs": 0.1,
+    "max_discharge_current_a": 6.6,
+    "internal_resistance_mOhm": 35.0,
+    "operating_temp_range": {
+      "charge": "0°C to 45°C",
+      "discharge": "-20°C to 60°C",
+      "storage": "-10°C to 45°C"
+    },
+    "cycle_life": "500+ cycles",
+    "certifications": [
+      "IS 16046:2018",
+      "CE",
+      "UN38.3",
+      "RoHS"
+    ],
+    "image": "/static/images/products/sunka_18650_2200.jpg",
+    "description": "High performance 18650 Li-ion battery cell delivering 2200mAh (8.14Wh) capacity with Bureau of Indian Standards (BIS IS 16046) certification.",
+    "features": [
+      "High energy density 2200mAh 3.7V cell",
+      "BIS IS 16046:2018 Certified",
+      "Low self-discharge rate retains charge during long storage"
+    ],
+    "moq": 50,
+    "lead_time": "In Stock (Ships in 24 hrs)"
+  },
+  {
+    "id": "sunka-18650-2000",
+    "model": "SUNKA 18650-2000",
+    "title": "3.7V 2000mAh 18650 Rechargeable Li-ion Battery Cell",
+    "chemistry": "Lithium",
+    "chemistry_code": "lithium",
+    "voltage": 3.7,
+    "capacity_ah": 2.0,
+    "capacity_bucket": "2Ah",
+    "energy_wh": 7.4,
+    "terminal_type": "Button / Flat Top",
+    "terminal_code": "f1",
+    "applications": [
+      "LED Flashlights",
+      "Emergency Lighting",
+      "Solar Lighting",
+      "Power Banks",
+      "UPS Systems"
+    ],
+    "dimensions": {
+      "length_mm": 65,
+      "width_mm": 18,
+      "height_mm": 18,
+      "total_height_mm": 65,
+      "length_in": 2.56,
+      "width_in": 0.71,
+      "height_in": 0.71
+    },
+    "weight_kg": 0.043,
+    "weight_lbs": 0.09,
+    "max_discharge_current_a": 6.0,
+    "internal_resistance_mOhm": 38.0,
+    "operating_temp_range": {
+      "charge": "0°C to 45°C",
+      "discharge": "-20°C to 60°C",
+      "storage": "-10°C to 45°C"
+    },
+    "cycle_life": "500+ cycles",
+    "certifications": [
+      "IS 16046:2018",
+      "CE",
+      "UN38.3"
+    ],
+    "image": "/static/images/products/sunka_18650_2000.jpg",
+    "description": "SUNKA 3.7V 2000mAh 18650 Li-ion cell (7.40Wh) optimized for high reliability, portable devices, and custom pack assembly.",
+    "features": [
+      "Request model-specific safety documentation before ordering",
+      "Stable discharge voltage platform"
+    ],
+    "moq": 50,
+    "lead_time": "In Stock (Ships in 24 hrs)"
+  },
+  {
+    "id": "sunka-18650-1600",
+    "model": "SUNKA 18650-1600",
+    "title": "3.7V 1600mAh 18650 Rechargeable Li-ion Battery Cell",
+    "chemistry": "Lithium",
+    "chemistry_code": "lithium",
+    "voltage": 3.7,
+    "capacity_ah": 1.6,
+    "capacity_bucket": "1.6Ah",
+    "energy_wh": 5.92,
+    "terminal_type": "Button / Flat Top",
+    "terminal_code": "f1",
+    "applications": [
+      "LED Flashlights",
+      "Emergency Lighting",
+      "Solar Lighting",
+      "Security Equipment"
+    ],
+    "dimensions": {
+      "length_mm": 65,
+      "width_mm": 18,
+      "height_mm": 18,
+      "total_height_mm": 65,
+      "length_in": 2.56,
+      "width_in": 0.71,
+      "height_in": 0.71
+    },
+    "weight_kg": 0.04,
+    "weight_lbs": 0.08,
+    "max_discharge_current_a": 4.8,
+    "internal_resistance_mOhm": 40.0,
+    "operating_temp_range": {
+      "charge": "0°C to 45°C",
+      "discharge": "-20°C to 60°C",
+      "storage": "-10°C to 45°C"
+    },
+    "cycle_life": "500+ cycles",
+    "certifications": [
+      "IS 16046:2018",
+      "CE",
+      "RoHS",
+      "UN38.3"
+    ],
+    "image": "/static/images/products/sunka_18650_1600.jpg",
+    "description": "3.7V 1600mAh (5.92Wh) economical 18650 Li-ion battery cell for high volume solar lighting and emergency lanterns.",
+    "features": [
+      "Cost-effective OEM battery solution",
+      "Multiple safety certifications (BIS, CE, RoHS)"
+    ],
+    "moq": 100,
+    "lead_time": "In Stock (Ships in 24 hrs)"
+  },
+  {
+    "id": "sunka-rb495bs",
+    "model": "SUNKA RB495BS",
+    "title": "4V 9.5Ah Sealed Lead-Acid Rechargeable Battery",
+    "chemistry": "SLA",
+    "chemistry_code": "sla",
+    "voltage": 4,
+    "capacity_ah": 9.5,
+    "capacity_bucket": "9.5Ah",
+    "energy_wh": 38,
+    "terminal_type": "T1 / T2 Optional",
+    "terminal_code": "f1",
+    "applications": [
+      "Emergency Lighting",
+      "Alarm & Security Systems",
+      "UPS Systems",
+      "Solar Power Systems"
+    ],
+    "dimensions": {
+      "length_mm": 90,
+      "width_mm": 70,
+      "height_mm": 101,
+      "total_height_mm": 107,
+      "length_in": 3.54,
+      "width_in": 2.76,
+      "height_in": 3.98
+    },
+    "weight_kg": 0.82,
+    "weight_lbs": 1.81,
+    "max_discharge_current_a": 142.5,
+    "internal_resistance_mOhm": 20.0,
+    "operating_temp_range": {
+      "charge": "-10°C to 40°C",
+      "discharge": "-15°C to 50°C",
+      "storage": "-20°C to 40°C"
+    },
+    "cycle_life": "300 - 500 cycles at 100% DOD",
+    "certifications": [
+      "CE",
+      "UL94-HB"
+    ],
+    "image": "/static/images/products/sunka_rb495bs.jpg",
+    "description": "High capacity 4V 9.5Ah SLA battery engineered for heavy standby discharge requirements in emergency lights and scale devices.",
+    "features": [
+      "Spill-proof, maintenance-free construction",
+      "High energy density in compact form factor"
+    ],
+    "moq": 10,
+    "lead_time": "In Stock (Ships in 24 hrs)"
+  },
+  {
+    "id": "sunka-rb460bs",
+    "model": "SUNKA RB460BS",
+    "title": "4V 6.0Ah Sealed Lead-Acid Rechargeable Battery",
+    "chemistry": "SLA",
+    "chemistry_code": "sla",
+    "voltage": 4,
+    "capacity_ah": 6.0,
+    "capacity_bucket": "6Ah",
+    "energy_wh": 24,
+    "terminal_type": "T1 (Faston 187)",
+    "terminal_code": "f1",
+    "applications": [
+      "UPS Systems",
+      "Emergency Lighting",
+      "Security Systems"
+    ],
+    "dimensions": {
+      "length_mm": 70,
+      "width_mm": 47,
+      "height_mm": 101,
+      "total_height_mm": 107,
+      "length_in": 2.76,
+      "width_in": 1.85,
+      "height_in": 3.98
+    },
+    "weight_kg": 0.55,
+    "weight_lbs": 1.21,
+    "max_discharge_current_a": 90,
+    "internal_resistance_mOhm": 22.0,
+    "operating_temp_range": {
+      "charge": "-10°C to 40°C",
+      "discharge": "-15°C to 50°C",
+      "storage": "-20°C to 40°C"
+    },
+    "cycle_life": "300 - 500 cycles at 100% DOD",
+    "certifications": [
+      "CE"
+    ],
+    "image": "/static/images/products/sunka_rb460bs.jpg",
+    "description": "SUNKA RB460BS 4V 6.0Ah sealed lead acid battery with 3-5 years design service life.",
+    "features": [
+      "Leak-proof maintenance-free sealed design",
+      "Optimal charge acceptance"
+    ],
+    "moq": 10,
+    "lead_time": "In Stock (Ships in 24 hrs)"
+  },
+  {
+    "id": "sunka-rb650bs",
+    "model": "SUNKA RB650BS",
+    "title": "6V 5Ah Sealed Lead-Acid Rechargeable Battery",
+    "chemistry": "SLA",
+    "chemistry_code": "sla",
+    "voltage": 6,
+    "capacity_ah": 5,
+    "capacity_bucket": "5Ah",
+    "energy_wh": 30,
+    "terminal_type": "On request",
+    "terminal_code": "",
+    "applications": [],
+    "dimensions": {},
+    "weight_kg": null,
+    "weight_lbs": 1.59,
+    "max_discharge_current_a": 82.5,
+    "internal_resistance_mOhm": 24.0,
+    "operating_temp_range": {
+      "charge": "-10°C to 40°C",
+      "discharge": "-15°C to 50°C",
+      "storage": "-20°C to 40°C"
+    },
+    "cycle_life": "300 - 500 cycles at 100% DOD",
+    "certifications": [],
+    "image": "/static/images/products/customer/20261030_115446 (1).jpg",
+    "description": "SUNKA RB650BS rechargeable sealed lead-acid battery, rated 6V and 5Ah as printed on the supplied product label. Contact MERI Industries to confirm fit, availability and application suitability.",
+    "features": [
+      "Sealed lead-acid rechargeable battery",
+      "One-year supplier warranty"
+    ],
+    "moq": null,
+    "lead_time": "Confirm availability",
+    "photo_gallery": [
+      {
+        "url": "/static/images/products/studio/rb650bs.png",
+        "rotation": 0,
+        "caption": "Studio-enhanced product image"
+      },
+      {
+        "url": "/static/images/products/customer/20261030_115446 (1).jpg",
+        "rotation": 90
+      }
+    ],
+    "photo_rotation": 0,
+    "label_specs": [
+      [
+        "Brand",
+        "SUNKA"
+      ],
+      [
+        "Model",
+        "RB650BS"
+      ],
+      [
+        "Nominal voltage",
+        "6 V"
+      ],
+      [
+        "Rated capacity",
+        "5 Ah"
+      ],
+      [
+        "Chemistry",
+        "Sealed lead-acid rechargeable battery"
+      ],
+      [
+        "Cycle charging voltage (label)",
+        "7.20–7.50 V"
+      ],
+      [
+        "Standby charging voltage (label)",
+        "6.75–6.90 V"
+      ],
+      [
+        "Maximum charging current (label)",
+        "1.65 A"
+      ],
+      [
+        "Dimensions, weight and terminal size",
+        "Available on request"
+      ],
+      [
+        "Warranty",
+        "6 months"
+      ]
+    ],
+    "original_photo_gallery": [
+      {
+        "url": "/static/images/products/customer/20261030_115446 (1).jpg",
+        "rotation": 90
+      }
+    ]
+  },
+  {
+    "id": "sunka-rb613e",
+    "model": "SUNKA RB613E",
+    "title": "6V 1.3Ah Compact Sealed Lead-Acid Battery",
+    "chemistry": "SLA",
+    "chemistry_code": "sla",
+    "voltage": 6,
+    "capacity_ah": 1.3,
+    "capacity_bucket": "1.3Ah",
+    "energy_wh": 7.8,
+    "terminal_type": "F1 (Faston Tab 187)",
+    "terminal_code": "f1",
+    "applications": [
+      "UPS Systems",
+      "Security & Alarm Systems",
+      "Emergency Lighting"
+    ],
+    "dimensions": {
+      "length_mm": 97,
+      "width_mm": 24,
+      "height_mm": 52,
+      "total_height_mm": 57,
+      "length_in": 3.82,
+      "width_in": 0.94,
+      "height_in": 2.05
+    },
+    "weight_kg": 0.3,
+    "weight_lbs": 0.66,
+    "max_discharge_current_a": 19.5,
+    "internal_resistance_mOhm": 45.0,
+    "operating_temp_range": {
+      "charge": "-10°C to 40°C",
+      "discharge": "-15°C to 50°C",
+      "storage": "-20°C to 40°C"
+    },
+    "cycle_life": "300 - 500 cycles",
+    "certifications": [
+      "CE"
+    ],
+    "image": "/static/images/products/sunka_rb613e.jpg",
+    "description": "Ultra-compact 6V 1.3Ah SLA rechargeable battery for small electronic instruments.",
+    "features": [
+      "Maintenance-free sealed construction",
+      "Long standby service life"
+    ],
+    "moq": 20,
+    "lead_time": "In Stock (Ships in 24 hrs)"
+  },
+  {
+    "id": "sunka-rb1213e",
+    "model": "SUNKA RB1213E",
+    "title": "12V 1.3Ah Sealed Lead-Acid Rechargeable Battery",
+    "chemistry": "SLA",
+    "chemistry_code": "sla",
+    "voltage": 12,
+    "capacity_ah": 1.3,
+    "capacity_bucket": "1.3Ah",
+    "energy_wh": 15.6,
+    "terminal_type": "F1 (Faston Tab 187)",
+    "terminal_code": "f1",
+    "applications": [
+      "UPS Systems",
+      "Security & Alarm Systems",
+      "Emergency Lighting"
+    ],
+    "dimensions": {
+      "length_mm": 97,
+      "width_mm": 43,
+      "height_mm": 52,
+      "total_height_mm": 58,
+      "length_in": 3.82,
+      "width_in": 1.69,
+      "height_in": 2.05
+    },
+    "weight_kg": 0.55,
+    "weight_lbs": 1.21,
+    "max_discharge_current_a": 19.5,
+    "internal_resistance_mOhm": 50.0,
+    "operating_temp_range": {
+      "charge": "-10°C to 40°C",
+      "discharge": "-15°C to 50°C",
+      "storage": "-20°C to 40°C"
+    },
+    "cycle_life": "300 - 500 cycles",
+    "certifications": [
+      "CE"
+    ],
+    "image": "/static/images/products/sunka_rb1213e.jpg",
+    "description": "12V 1.3Ah AGM SLA battery engineered for compact power backup.",
+    "features": [
+      "High reliability lead plates",
+      "Recyclable eco-friendly design"
+    ],
+    "moq": 20,
+    "lead_time": "In Stock (Ships in 24 hrs)"
+  },
+  {
+    "id": "sunka-rb410",
+    "model": "SUNKA RB410",
+    "title": "4V 1Ah Sealed Lead-Acid Rechargeable Battery",
+    "chemistry": "SLA",
+    "chemistry_code": "sla",
+    "voltage": 4,
+    "capacity_ah": 1,
+    "capacity_bucket": "1Ah",
+    "energy_wh": 4,
+    "terminal_type": "On request",
+    "terminal_code": "",
+    "applications": [],
+    "dimensions": {},
+    "weight_kg": null,
+    "weight_lbs": 0.33,
+    "max_discharge_current_a": 15,
+    "internal_resistance_mOhm": 40.0,
+    "operating_temp_range": {
+      "charge": "-10°C to 40°C",
+      "discharge": "-15°C to 50°C",
+      "storage": "-20°C to 40°C"
+    },
+    "cycle_life": "300 - 500 cycles",
+    "certifications": [],
+    "image": "/static/images/products/customer/20261030_115119 (1).jpg",
+    "description": "SUNKA RB410 rechargeable sealed lead-acid battery, rated 4V and 1Ah as printed on the supplied product label. Contact MERI Industries to confirm fit, availability and application suitability.",
+    "features": [
+      "Sealed lead-acid rechargeable battery",
+      "One-year supplier warranty"
+    ],
+    "moq": null,
+    "lead_time": "Confirm availability",
+    "photo_gallery": [
+      {
+        "url": "/static/images/products/studio/rb410.png",
+        "rotation": 0,
+        "caption": "Studio-enhanced product image"
+      },
+      {
+        "url": "/static/images/products/customer/20261030_115119 (1).jpg",
+        "rotation": 180
+      }
+    ],
+    "photo_rotation": 0,
+    "label_specs": [
+      [
+        "Brand",
+        "SUNKA"
+      ],
+      [
+        "Model",
+        "RB410"
+      ],
+      [
+        "Nominal voltage",
+        "4 V"
+      ],
+      [
+        "Rated capacity",
+        "1 Ah"
+      ],
+      [
+        "Chemistry",
+        "Sealed lead-acid rechargeable battery"
+      ],
+      [
+        "Dimensions, weight and terminal size",
+        "Available on request"
+      ],
+      [
+        "Warranty",
+        "6 months"
+      ]
+    ],
+    "original_photo_gallery": [
+      {
+        "url": "/static/images/products/customer/20261030_115119 (1).jpg",
+        "rotation": 180
+      }
+    ]
+  },
+  {
+    "id": "sunka-rb425",
+    "model": "SUNKA RB425",
+    "title": "4V 2.5Ah Sealed Lead-Acid Rechargeable Battery",
+    "chemistry": "SLA",
+    "chemistry_code": "sla",
+    "voltage": 4,
+    "capacity_ah": 2.5,
+    "capacity_bucket": "2.5Ah",
+    "energy_wh": 10.0,
+    "terminal_type": "On request",
+    "terminal_code": "",
+    "applications": [],
+    "dimensions": {},
+    "weight_kg": null,
+    "moq": null,
+    "lead_time": "Confirm availability",
+    "image": "/static/images/products/customer/20261030_115113 (1).jpg",
+    "photo_gallery": [
+      {
+        "url": "/static/images/products/studio/rb425.png",
+        "rotation": 0,
+        "caption": "Studio-enhanced product image"
+      },
+      {
+        "url": "/static/images/products/customer/20261030_115113 (1).jpg",
+        "rotation": 180
+      }
+    ],
+    "photo_rotation": 0,
+    "label_specs": [
+      [
+        "Brand",
+        "SUNKA"
+      ],
+      [
+        "Model",
+        "RB425"
+      ],
+      [
+        "Nominal voltage",
+        "4 V"
+      ],
+      [
+        "Rated capacity",
+        "2.5 Ah"
+      ],
+      [
+        "Chemistry",
+        "Sealed lead-acid rechargeable battery"
+      ],
+      [
+        "Dimensions, weight and terminal size",
+        "Available on request"
+      ],
+      [
+        "Warranty",
+        "6 months"
+      ]
+    ],
+    "description": "SUNKA RB425 rechargeable sealed lead-acid battery, rated 4V and 2.5Ah as printed on the supplied product label. Contact MERI Industries to confirm fit, availability and application suitability.",
+    "features": [
+      "Sealed lead-acid rechargeable battery",
+      "One-year supplier warranty"
+    ],
+    "certifications": [],
+    "original_photo_gallery": [
+      {
+        "url": "/static/images/products/customer/20261030_115113 (1).jpg",
+        "rotation": 180
+      }
+    ]
+  },
+  {
+    "id": "sunka-rb450e",
+    "model": "SUNKA RB450E",
+    "title": "4V 5Ah Sealed Lead-Acid Rechargeable Battery",
+    "chemistry": "SLA",
+    "chemistry_code": "sla",
+    "voltage": 4,
+    "capacity_ah": 5,
+    "capacity_bucket": "5Ah",
+    "energy_wh": 20,
+    "terminal_type": "On request",
+    "terminal_code": "",
+    "applications": [],
+    "dimensions": {},
+    "weight_kg": null,
+    "moq": null,
+    "lead_time": "Confirm availability",
+    "image": "/static/images/products/customer/20261030_115129 (1).jpg",
+    "photo_gallery": [
+      {
+        "url": "/static/images/products/studio/rb450e.png",
+        "rotation": 0,
+        "caption": "Studio-enhanced product image"
+      },
+      {
+        "url": "/static/images/products/customer/20261030_115129 (1).jpg",
+        "rotation": -90
+      }
+    ],
+    "photo_rotation": 0,
+    "label_specs": [
+      [
+        "Brand",
+        "SUNKA"
+      ],
+      [
+        "Model",
+        "RB450E"
+      ],
+      [
+        "Nominal voltage",
+        "4 V"
+      ],
+      [
+        "Rated capacity",
+        "5 Ah"
+      ],
+      [
+        "Chemistry",
+        "Sealed lead-acid rechargeable battery"
+      ],
+      [
+        "Cycle charging voltage (label)",
+        "4.70–4.90 V"
+      ],
+      [
+        "Standby charging voltage (label)",
+        "4.50–4.80 V"
+      ],
+      [
+        "Maximum charging current (label)",
+        "1.5 A"
+      ],
+      [
+        "Dimensions, weight and terminal size",
+        "Available on request"
+      ],
+      [
+        "Warranty",
+        "6 months"
+      ]
+    ],
+    "description": "SUNKA RB450E rechargeable sealed lead-acid battery, rated 4V and 5Ah as printed on the supplied product label. Contact MERI Industries to confirm fit, availability and application suitability.",
+    "features": [
+      "Sealed lead-acid rechargeable battery",
+      "One-year supplier warranty"
+    ],
+    "certifications": [],
+    "original_photo_gallery": [
+      {
+        "url": "/static/images/products/customer/20261030_115129 (1).jpg",
+        "rotation": -90
+      }
+    ]
+  },
+  {
+    "id": "sunka-rb455bs",
+    "model": "SUNKA RB455BS",
+    "title": "4V 5.5Ah Sealed Lead-Acid Rechargeable Battery",
+    "chemistry": "SLA",
+    "chemistry_code": "sla",
+    "voltage": 4,
+    "capacity_ah": 5.5,
+    "capacity_bucket": "5.5Ah",
+    "energy_wh": 22.0,
+    "terminal_type": "On request",
+    "terminal_code": "",
+    "applications": [],
+    "dimensions": {},
+    "weight_kg": null,
+    "moq": null,
+    "lead_time": "Confirm availability",
+    "image": "/static/images/products/customer/20261030_115142 (1).jpg",
+    "photo_gallery": [
+      {
+        "url": "/static/images/products/studio/rb455bs.png",
+        "rotation": 0,
+        "caption": "Studio-enhanced product image"
+      },
+      {
+        "url": "/static/images/products/customer/20261030_115142 (1).jpg",
+        "rotation": 0
+      }
+    ],
+    "photo_rotation": 0,
+    "label_specs": [
+      [
+        "Brand",
+        "SUNKA"
+      ],
+      [
+        "Model",
+        "RB455BS"
+      ],
+      [
+        "Nominal voltage",
+        "4 V"
+      ],
+      [
+        "Rated capacity",
+        "5.5 Ah"
+      ],
+      [
+        "Chemistry",
+        "Sealed lead-acid rechargeable battery"
+      ],
+      [
+        "Cycle charging voltage (label)",
+        "4.80–5.00 V"
+      ],
+      [
+        "Standby charging voltage (label)",
+        "4.50–4.60 V"
+      ],
+      [
+        "Maximum charging current (label)",
+        "1.65 A"
+      ],
+      [
+        "Dimensions, weight and terminal size",
+        "Available on request"
+      ],
+      [
+        "Warranty",
+        "6 months"
+      ]
+    ],
+    "description": "SUNKA RB455BS rechargeable sealed lead-acid battery, rated 4V and 5.5Ah as printed on the supplied product label. Contact MERI Industries to confirm fit, availability and application suitability.",
+    "features": [
+      "Sealed lead-acid rechargeable battery",
+      "One-year supplier warranty"
+    ],
+    "certifications": [],
+    "original_photo_gallery": [
+      {
+        "url": "/static/images/products/customer/20261030_115142 (1).jpg",
+        "rotation": 0
+      }
+    ]
+  },
+  {
+    "id": "sunka-rb655bs",
+    "model": "SUNKA RB655BS",
+    "title": "6V 5.5Ah Sealed Lead-Acid Rechargeable Battery",
+    "chemistry": "SLA",
+    "chemistry_code": "sla",
+    "voltage": 6,
+    "capacity_ah": 5.5,
+    "capacity_bucket": "5.5Ah",
+    "energy_wh": 33.0,
+    "terminal_type": "On request",
+    "terminal_code": "",
+    "applications": [],
+    "dimensions": {},
+    "weight_kg": null,
+    "moq": null,
+    "lead_time": "Confirm availability",
+    "image": "/static/images/products/customer/20261030_115439 (1).jpg",
+    "photo_gallery": [
+      {
+        "url": "/static/images/products/studio/rb655bs.png",
+        "rotation": 0,
+        "caption": "Studio-enhanced product image"
+      },
+      {
+        "url": "/static/images/products/studio/rb655bs-orange.png",
+        "rotation": 0,
+        "caption": "Studio-enhanced image · orange casing"
+      },
+      {
+        "url": "/static/images/products/customer/20261030_115439 (1).jpg",
+        "rotation": 90
+      },
+      {
+        "url": "/static/images/products/customer/20261030_115516 (1).jpg",
+        "rotation": 90
+      }
+    ],
+    "photo_rotation": 0,
+    "label_specs": [
+      [
+        "Brand",
+        "SUNKA"
+      ],
+      [
+        "Model",
+        "RB655BS"
+      ],
+      [
+        "Nominal voltage",
+        "6 V"
+      ],
+      [
+        "Rated capacity",
+        "5.5 Ah"
+      ],
+      [
+        "Chemistry",
+        "Sealed lead-acid rechargeable battery"
+      ],
+      [
+        "Cycle charging voltage (label)",
+        "7.20–7.50 V"
+      ],
+      [
+        "Standby charging voltage (label)",
+        "6.75–6.90 V"
+      ],
+      [
+        "Maximum charging current (label)",
+        "1.65 A"
+      ],
+      [
+        "Dimensions, weight and terminal size",
+        "Available on request"
+      ],
+      [
+        "Warranty",
+        "6 months"
+      ]
+    ],
+    "description": "SUNKA RB655BS rechargeable sealed lead-acid battery, rated 6V and 5.5Ah as printed on the supplied product label. Contact MERI Industries to confirm fit, availability and application suitability.",
+    "features": [
+      "Sealed lead-acid rechargeable battery",
+      "One-year supplier warranty"
+    ],
+    "certifications": [],
+    "original_photo_gallery": [
+      {
+        "url": "/static/images/products/customer/20261030_115439 (1).jpg",
+        "rotation": 90
+      },
+      {
+        "url": "/static/images/products/customer/20261030_115516 (1).jpg",
+        "rotation": 90
+      }
+    ]
+  },
+  {
+    "id": "sunka-rb1250e",
+    "model": "SUNKA RB1250E",
+    "title": "12V 5Ah Sealed Lead-Acid Rechargeable Battery",
+    "chemistry": "SLA",
+    "chemistry_code": "sla",
+    "voltage": 12,
+    "capacity_ah": 5,
+    "capacity_bucket": "5Ah",
+    "energy_wh": 60,
+    "terminal_type": "On request",
+    "terminal_code": "",
+    "applications": [],
+    "dimensions": {},
+    "weight_kg": null,
+    "moq": null,
+    "lead_time": "Confirm availability",
+    "image": "/static/images/products/customer/20261030_115459 (1).jpg",
+    "photo_gallery": [
+      {
+        "url": "/static/images/products/studio/rb1250e.png",
+        "rotation": 0,
+        "caption": "Studio-enhanced product image"
+      },
+      {
+        "url": "/static/images/products/customer/20261030_115459 (1).jpg",
+        "rotation": 90
+      },
+      {
+        "url": "/static/images/products/customer/20261030_115502 (1).jpg",
+        "rotation": 90
+      },
+      {
+        "url": "/static/images/products/customer/20261030_115504 (1).jpg",
+        "rotation": 90
+      }
+    ],
+    "photo_rotation": 0,
+    "label_specs": [
+      [
+        "Brand",
+        "SUNKA"
+      ],
+      [
+        "Model",
+        "RB1250E"
+      ],
+      [
+        "Nominal voltage",
+        "12 V"
+      ],
+      [
+        "Rated capacity",
+        "5 Ah"
+      ],
+      [
+        "Chemistry",
+        "Sealed lead-acid rechargeable battery"
+      ],
+      [
+        "Cycle charging voltage (label)",
+        "14.4–15.0 V"
+      ],
+      [
+        "Standby charging voltage (label)",
+        "13.5–13.8 V"
+      ],
+      [
+        "Maximum charging current (label)",
+        "1.5 A"
+      ],
+      [
+        "Dimensions, weight and terminal size",
+        "Available on request"
+      ],
+      [
+        "Warranty",
+        "6 months"
+      ]
+    ],
+    "description": "SUNKA RB1250E rechargeable sealed lead-acid battery, rated 12V and 5Ah as printed on the supplied product label. Contact MERI Industries to confirm fit, availability and application suitability.",
+    "features": [
+      "Sealed lead-acid rechargeable battery",
+      "One-year supplier warranty"
+    ],
+    "certifications": [],
+    "original_photo_gallery": [
+      {
+        "url": "/static/images/products/customer/20261030_115459 (1).jpg",
+        "rotation": 90
+      },
+      {
+        "url": "/static/images/products/customer/20261030_115502 (1).jpg",
+        "rotation": 90
+      },
+      {
+        "url": "/static/images/products/customer/20261030_115504 (1).jpg",
+        "rotation": 90
+      }
+    ]
+  },
+  {
+    "id": "sunka-rb645e",
+    "model": "SUNKA RB645E",
+    "title": "6V 4.5Ah Sealed Lead-Acid Rechargeable Battery",
+    "chemistry": "SLA",
+    "chemistry_code": "sla",
+    "voltage": 6,
+    "capacity_ah": 4.5,
+    "capacity_bucket": "4.5Ah",
+    "energy_wh": 27.0,
+    "terminal_type": "On request",
+    "terminal_code": "",
+    "applications": [],
+    "dimensions": {},
+    "weight_kg": null,
+    "moq": null,
+    "lead_time": "Confirm availability",
+    "image": "/static/images/products/customer/20261030_115533 (1).jpg",
+    "photo_gallery": [
+      {
+        "url": "/static/images/products/studio/rb645e.png",
+        "rotation": 0,
+        "caption": "Studio-enhanced product image"
+      },
+      {
+        "url": "/static/images/products/customer/20261030_115533 (1).jpg",
+        "rotation": 90
+      }
+    ],
+    "photo_rotation": 0,
+    "label_specs": [
+      [
+        "Brand",
+        "SUNKA"
+      ],
+      [
+        "Model",
+        "RB645E"
+      ],
+      [
+        "Nominal voltage",
+        "6 V"
+      ],
+      [
+        "Rated capacity",
+        "4.5 Ah"
+      ],
+      [
+        "Chemistry",
+        "Sealed lead-acid rechargeable battery"
+      ],
+      [
+        "Cycle charging voltage (label)",
+        "7.20–7.50 V"
+      ],
+      [
+        "Standby charging voltage (label)",
+        "6.75–6.90 V"
+      ],
+      [
+        "Maximum charging current (label)",
+        "1.35 A"
+      ],
+      [
+        "Dimensions, weight and terminal size",
+        "Available on request"
+      ],
+      [
+        "Warranty",
+        "6 months"
+      ]
+    ],
+    "description": "SUNKA RB645E rechargeable sealed lead-acid battery, rated 6V and 4.5Ah as printed on the supplied product label. Contact MERI Industries to confirm fit, availability and application suitability.",
+    "features": [
+      "Sealed lead-acid rechargeable battery",
+      "One-year supplier warranty"
+    ],
+    "certifications": [],
+    "original_photo_gallery": [
+      {
+        "url": "/static/images/products/customer/20261030_115533 (1).jpg",
+        "rotation": 90
+      }
+    ]
+  },
+  {
+    "id": "sunka-rb1223b",
+    "model": "SUNKA RB1223B",
+    "title": "12V 2.3Ah Sealed Lead-Acid Rechargeable Battery",
+    "chemistry": "SLA",
+    "chemistry_code": "sla",
+    "voltage": 12,
+    "capacity_ah": 2.3,
+    "capacity_bucket": "2.3Ah",
+    "energy_wh": 27.6,
+    "terminal_type": "On request",
+    "terminal_code": "",
+    "applications": [],
+    "dimensions": {},
+    "weight_kg": null,
+    "moq": null,
+    "lead_time": "Confirm availability",
+    "image": "/static/images/products/customer/20261030_115754 (1).jpg",
+    "photo_gallery": [
+      {
+        "url": "/static/images/products/studio/rb1223b.png",
+        "rotation": 0,
+        "caption": "Studio-enhanced product image"
+      },
+      {
+        "url": "/static/images/products/customer/20261030_115754 (1).jpg",
+        "rotation": -90
+      }
+    ],
+    "photo_rotation": 0,
+    "label_specs": [
+      [
+        "Brand",
+        "SUNKA"
+      ],
+      [
+        "Model",
+        "RB1223B"
+      ],
+      [
+        "Nominal voltage",
+        "12 V"
+      ],
+      [
+        "Rated capacity",
+        "2.3 Ah"
+      ],
+      [
+        "Chemistry",
+        "Sealed lead-acid rechargeable battery"
+      ],
+      [
+        "Cycle charging voltage (label)",
+        "14.4–15.0 V"
+      ],
+      [
+        "Standby charging voltage (label)",
+        "13.5–13.8 V"
+      ],
+      [
+        "Maximum charging current (label)",
+        "0.69 A"
+      ],
+      [
+        "Dimensions, weight and terminal size",
+        "Available on request"
+      ],
+      [
+        "Warranty",
+        "6 months"
+      ]
+    ],
+    "description": "SUNKA RB1223B rechargeable sealed lead-acid battery, rated 12V and 2.3Ah as printed on the supplied product label. Contact MERI Industries to confirm fit, availability and application suitability.",
+    "features": [
+      "Sealed lead-acid rechargeable battery",
+      "One-year supplier warranty"
+    ],
+    "certifications": [],
+    "original_photo_gallery": [
+      {
+        "url": "/static/images/products/customer/20261030_115754 (1).jpg",
+        "rotation": -90
+      }
+    ]
+  }
+]

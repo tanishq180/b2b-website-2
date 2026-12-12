@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0B192C">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="format-detection" content="telephone=no">
+  <title>{% block title %}MERI Industries, supplier of Sunka batteries{% endblock %}</title>
+  <meta name="description"
+    content="{% block meta_description %}MERI Industries is a Chennai-based importer and wholesaler of SUNKA sealed lead-acid batteries and Lithium-ion Cells, imported from China for business customers across India since 2014.{% endblock %}">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="MERI Industries, supplier of Sunka batteries">
+  <meta property="og:description" content="Chennai-based importer and wholesaler of Sunka sealed lead-acid batteries and Lithium-ion Cells. Since 2014. One-year warranty. Ask for model availability and pricing.">
+  <meta property="og:image" content="{{ url_for('static', filename='images/sunka-hero-light.png', _external=True) }}">
+  <meta property="og:image:alt" content="Sunka battery supplied by MERI Industries">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- Fonts: Inter, JetBrains Mono & Montserrat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Montserrat:wght@600;700;800;900&display=swap"
+    rel="stylesheet">
+
+  <!-- Favicon & Touch Icons -->
+  <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='images/favicon.ico') }}">
+  <link rel="icon" type="image/png" sizes="32x32" href="{{ url_for('static', filename='images/favicon.png') }}">
+  <link rel="apple-touch-icon" sizes="180x180" href="{{ url_for('static', filename='images/apple-touch-icon.png') }}">
+  <link rel="shortcut icon" href="{{ url_for('static', filename='images/favicon.ico') }}">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+  {% block head_extra %}{% endblock %}
+<link rel="stylesheet" href="/static/css/buyer-updates.css">
+  <link rel="stylesheet" href="/static/css/sunka.css">
+</head>
+
+<body>
+
+  <!-- Navigation Header Block -->
+  {% block header %}
+
+  <div class="trade-strip"><div class="container">
+    <span>Wholesale batteries &middot; Chennai, India</span>
+    <a href="tel:+917538844410">+91 75388 44410</a>
+  </div></div>
+  <nav class="main-header">
+    <div class="container navbar-flex">
+      <a href="/" class="brand-logo" aria-label="MERI Industries - Home">
+        <span class="power-mark"><svg class="ui-icon" aria-hidden="true"><use href="/static/images/ui-icons.svg#bolt"></use></svg></span>
+        <span class="sunka-wordmark">SUNKA<small>MERI INDUSTRIES</small></span>
+      </a>
+
+      <!-- Desktop Header Live Search Box -->
+      <div class="header-search-wrapper" style="position: relative; max-width: 280px; width: 100%; display: none;">
+        <span class="header-search-icon"><svg class="ui-icon" aria-hidden="true"><use href="/static/images/ui-icons.svg#search"></use></svg></span>
+        <input type="text" id="header-search-input" class="header-search-input" placeholder="Search battery model..." autocomplete="off" aria-label="Search battery catalog">
+        <div id="header-search-results" class="header-search-results"></div>
+      </div>
+
+      <ul class="nav-menu">
+        <li><a href="/" class="nav-link {% if request.path == '/' %}active{% endif %}">Home</a></li>
+        <li><a href="/catalog" class="nav-link {% if request.path == '/catalog' %}active{% endif %}">Products</a></li>
+        <li><a href="/about" class="nav-link {% if request.path == '/about' %}active{% endif %}">About</a></li><li><a href="/contact" class="nav-link {% if request.path == '/contact' %}active{% endif %}">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="/download/catalog-pdf" class="btn btn-outline-navy" target="_blank" rel="noopener noreferrer">Battery Catalog PDF <svg class="ui-icon" aria-hidden="true"><use href="/static/images/ui-icons.svg#file"></use></svg></a>
+        {% if request.path != '/contact' %}
+        <a href="/contact" class="btn btn-accent">Request Bulk Quote</a>
+        {% endif %}
+      </div>
+
+      <!-- Hamburger Button for Mobile -->
+      <button class="mobile-menu-toggle" id="mobile-menu-toggle" type="button" aria-label="Toggle mobile menu">
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- 2. Mobile Slide-out Drawer Navigation -->
+  <div id="mobile-nav-overlay" class="mobile-nav-overlay"></div>
+  <aside id="mobile-nav-drawer" class="mobile-nav-drawer" aria-label="Mobile Navigation">
+    <div class="mobile-nav-header">
+      <a href="/" class="brand-logo" aria-label="MERI Industries - Home">
+        <div class="logo-icon"><img src="{{ url_for('static', filename='images/meri_logo.png') }}" alt="MERI Industries Logo" width="44" height="44">
+        </div>
+        <div class="brand-text-group">
+          <span class="brand-title">MERI <span class="accent">INDUSTRIES</span></span>
+        </div>
+      </a>
+      <button id="mobile-nav-close" class="mobile-nav-close-btn" aria-label="Close menu">&times;</button>
+    </div>
+
+    <div class="mobile-nav-body">
+      <!-- Mobile Search Box -->
+      <div class="mobile-search-wrapper">
+        <span class="mobile-search-icon"><svg class="ui-icon" aria-hidden="true"><use href="/static/images/ui-icons.svg#search"></use></svg></span>
+        <input type="text" id="mobile-search-input" class="mobile-search-input" placeholder="Search battery model..."
+          autocomplete="off">
+        <div id="mobile-search-results" class="header-search-results"></div>
+      </div>
+
+      <!-- Navigation Links -->
+      <ul class="mobile-nav-menu">
+        <li><a href="/" class="mobile-nav-link {% if request.path == '/' %}active{% endif %}"><svg class="ui-icon" aria-hidden="true"><use href="/static/images/ui-icons.svg#home"></use></svg> Home</a></li>
+        <li><a href="/catalog" class="mobile-nav-link {% if request.path == '/catalog' %}active{% endif %}"><svg class="ui-icon" aria-hidden="true"><use href="/static/images/ui-icons.svg#bolt"></use></svg> Products</a></li>
+        <li><a href="/contact" class="mobile-nav-link {% if request.path == '/contact' %}active{% endif %}"><svg class="ui-icon" aria-hidden="true"><use href="/static/images/ui-icons.svg#phone"></use></svg> Contact</a></li>
+      </ul>
+
+      <!-- Action Buttons -->
+      <div class="mobile-nav-actions">
+        <a href="/download/catalog-pdf" class="btn btn-outline-navy" style="width: 100%; text-align: center;"
+          target="_blank" rel="noopener noreferrer"><svg class="ui-icon" aria-hidden="true"><use href="/static/images/ui-icons.svg#file"></use></svg> View PDF Catalog</a>
+      </div>
+
+      <!-- Direct Contact Hotline -->
+      <div class="mobile-nav-contact">
+        <div class="mobile-contact-title">Contact MERI Industries</div>
+        <a href="tel:+917538844410" class="mobile-contact-item"><svg class="ui-icon" aria-hidden="true"><use href="/static/images/ui-icons.svg#phone"></use></svg> +91 7538844410</a>
+        <a href="mailto:merihindustries@gmail.com" class="mobile-contact-item"><svg class="ui-icon" aria-hidden="true"><use href="/static/images/ui-icons.svg#mail"></use></svg> merihindustries@gmail.com</a>
+      </div>
+    </div>
+  </aside>
+  {% endblock %}
+
+  <!-- Main Body Content Placeholder -->
+  <main>
+    {% block content %}
+    {{ custom_body|safe if custom_body else '' }}
+    {% endblock %}
+  </main>
+
+  <!-- Product quote form; the Contact page uses its inline form. -->
+  {% if request.path != '/contact' %}
+  <div id="rfq-modal-overlay" class="rfq-modal-overlay" role="dialog" aria-modal="true" aria-labelledby="rfq-modal-title" style="display: none;">
+    <div class="rfq-modal-dialog">
+      <div class="rfq-modal-content">
+        <!-- Modal Header -->
+        <div class="rfq-modal-header">
+          <div class="rfq-modal-header-text">
+            <div class="rfq-modal-badge"><svg class="ui-icon" aria-hidden="true"><use href="/static/images/ui-icons.svg#bolt"></use></svg> PRODUCT ENQUIRY</div>
+            <h2 id="rfq-modal-title" class="rfq-modal-title">Ask for a price</h2>
+            <p class="rfq-modal-subtitle">Request pricing and product details from MERI Industries. We aim to reply within one working day.</p>
+          </div>
+          <button type="button" id="rfq-modal-close" class="rfq-modal-close-btn" aria-label="Close quote modal" title="Close">&times;</button>
+        </div>
+
+        <!-- Selected Product Context Banner -->
+        <div id="rfq-modal-product-banner" class="rfq-selected-product-box" style="display: none;">
+          <div class="rfq-product-badge-icon"><svg class="ui-icon" aria-hidden="true"><use href="/static/images/ui-icons.svg#battery"></use></svg></div>
+          <div class="rfq-product-info">
+            <span class="rfq-product-label">Selected Battery Model:</span>
+            <strong id="rfq-selected-model-text" class="rfq-product-name">SUNKA MR1232BS</strong>
+          </div>
+        </div>
+
+        <!-- Status Box for confirmation / feedback -->
+        <div id="rfq-modal-status" class="rfq-modal-status-box" style="display: none;"></div>
+
+        <!-- Form Body -->
+        <div class="rfq-modal-body">
+          <form id="b2b-center-rfq-form" class="rfq-center-form" action="https://formspree.io/f/mwlkyyrr" method="POST">
+            <input type="hidden" name="_subject" value="New B2B Bulk RFQ Request - MERI Industries">
+            
+            <div class="rfq-form-row">
+              <div class="rfq-form-col">
+                <label for="modal-rfq-name" class="rfq-form-label">Full Name <span class="required">*</span></label>
+                <input type="text" id="modal-rfq-name" name="full_name" class="rfq-modal-input" placeholder="Your name" required autocomplete="name">
+              </div>
+              <div class="rfq-form-col">
+                <label for="modal-rfq-company" class="rfq-form-label">Company / Organization <span class="required">*</span></label>
+                <input type="text" id="modal-rfq-company" name="company_name" class="rfq-modal-input" placeholder="Your company" required autocomplete="organization">
+              </div>
+            </div>
+
+            <div class="rfq-form-row">
+              <div class="rfq-form-col">
+                <label for="modal-rfq-email" class="rfq-form-label">Email <span class="required">*</span></label>
+                <input type="email" id="modal-rfq-email" name="email" class="rfq-modal-input" placeholder="you@company.com" required autocomplete="email">
+              </div>
+              <div class="rfq-form-col">
+                <label for="modal-rfq-phone" class="rfq-form-label">Phone Number <span class="required">*</span></label>
+                <input type="tel" id="modal-rfq-phone" name="phone" class="rfq-modal-input" placeholder="+91 98765 43210" required autocomplete="tel">
+              </div>
+            </div>
+
+            <div class="rfq-form-row">
+              <div class="rfq-form-col">
+                <label for="modal-rfq-model" class="rfq-form-label">Battery Model / Spec</label>
+                <input type="text" id="modal-rfq-model" name="product_model" class="rfq-modal-input" placeholder="e.g. SUNKA MR1232BS">
+              </div>
+              <div class="rfq-form-col">
+                <label for="modal-rfq-qty" class="rfq-form-label">Quantity (minimum 10 pieces)</label>
+                <input type="number" id="modal-rfq-qty" name="estimated_qty" class="rfq-modal-input" min="10" value="10" placeholder="10">
+              </div>
+            </div>
+
+            <div class="rfq-form-row full-width">
+              <div class="rfq-form-col">
+                <label for="modal-rfq-app" class="rfq-form-label">Equipment or use (optional)</label>
+                <input id="modal-rfq-app" name="application_details" class="rfq-modal-input" placeholder="e.g. UPS, alarm panel or emergency light">
+              </div>
+            </div>
+
+            <div class="rfq-form-row full-width">
+              <div class="rfq-form-col">
+                <label for="modal-rfq-message" class="rfq-form-label">Your requirements</label>
+                <textarea id="modal-rfq-message" name="message" class="rfq-modal-textarea" rows="3" placeholder="Tell us the model, quantity, equipment and delivery location."></textarea>
+              </div>
+            </div>
+
+            <div class="rfq-modal-footer">
+              <button type="submit" id="modal-rfq-submit" class="btn btn-accent btn-lg w-100">
+                <span><svg class="ui-icon" aria-hidden="true"><use href="/static/images/ui-icons.svg#bolt"></use></svg> Send enquiry</span>
+              </button>
+              <div class="rfq-modal-direct-call">
+                <span>Have a question?</span>
+                <a href="tel:+917538844410"><svg class="ui-icon" aria-hidden="true"><use href="/static/images/ui-icons.svg#phone"></use></svg> Call +91 7538844410</a>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  {% endif %}
+
+  <!-- 4. Footer -->
+  {% block footer %}
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <h3>MERI <span class="accent" style="color:var(--color-accent-orange);">INDUSTRIES</span></h3>
+        <p class="mb-3">MERI Industries is a Chennai-based importer and wholesaler of SUNKA sealed lead-acid batteries and
+          Lithium-ion Cells. We import batteries from China and supply business customers across India.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Battery Chemistries</h4>
+        <ul>
+          <li><a href="/catalog?chemistry=sla">Lead Acid</a></li>
+          <li><a href="/catalog?chemistry=lithium">Lithium-ion Cells</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h4>Target Applications</h4>
+        <ul>
+          <li><a href="/catalog?application=UPS+Systems">UPS backup</a></li>
+          <li><a href="/catalog?application=Solar+%26+Energy+Storage">Solar backup equipment</a></li>
+          <li><a href="/catalog?application=Fire+%26+Security">Security &amp; Fire Alarms</a></li>
+          <li><a href="/catalog?application=Emergency+Lighting">Emergency Lighting</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h4>Technical Resources</h4>
+        <ul>
+          <li><a href="/download/catalog-pdf" target="_blank" rel="noopener noreferrer">View PDF Catalog</a></li>
+          <li><a href="/contact">Contact and support</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 MERI Industries. All rights reserved. MERI Industries — Chennai-based importer and wholesaler of Sunka batteries, since 2014.</p>
+    </div>
+  </footer>
+  {% endblock %}
+
+  <!-- 5. Mobile Sticky Bottom Action Bar -->
+  <nav class="mobile-bottom-bar" aria-label="Mobile quick actions">
+    <a href="/catalog" class="mobile-bar-item {% if request.path == '/catalog' %}active{% endif %}">
+      <span class="bar-icon"><svg class="ui-icon" aria-hidden="true"><use href="/static/images/ui-icons.svg#bolt"></use></svg></span>
+      <span class="bar-label">Products</span>
+    </a>
+    <a href="tel:+917538844410" class="mobile-bar-item">
+      <span class="bar-icon"><svg class="ui-icon" aria-hidden="true"><use href="/static/images/ui-icons.svg#phone"></use></svg></span>
+      <span class="bar-label">Call Sales</span>
+    </a>
+    {% if request.path != '/contact' %}
+    <a href="javascript:void(0);" class="mobile-bar-item mobile-bar-rfq" id="mobile-bar-rfq-btn">
+      <span class="bar-icon"><svg class="ui-icon" aria-hidden="true"><use href="/static/images/ui-icons.svg#file"></use></svg></span>
+      <span class="bar-label">Get Quote</span>
+    </a>
+    {% else %}
+    <a href="mailto:merihindustries@gmail.com" class="mobile-bar-item">
+      <span class="bar-icon"><svg class="ui-icon" aria-hidden="true"><use href="/static/images/ui-icons.svg#mail"></use></svg></span>
+      <span class="bar-label">Email Us</span>
+    </a>
+    {% endif %}
+  </nav>
+
+  <!-- Scripts -->
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+  {% block scripts %}{% endblock %}
+<script src="/static/js/buyer-updates.js"></script></body>
+
+</html>

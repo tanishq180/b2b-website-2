@@ -1,0 +1,64 @@
+{% extends "layout.html" %}
+{% block title %}Sunka Batteries | MERI Industries{% endblock %}
+{% block content %}
+<section class="power-hero">
+  <div class="container power-layout">
+    <div>
+      <div class="trade-label">Wholesale batteries / MERI Industries</div>
+      <h1>More power.<span>Less downtime.</span></h1>
+      <p>Sunka sealed lead-acid batteries and lithium-ion cells for UPS systems, solar backup, security and emergency lighting. Supplied across India from Chennai.</p>
+      <div class="trade-actions">
+        <a class="btn btn-accent" href="/catalog">Explore batteries ↗</a>
+        <a class="btn btn-outline-light" href="/contact">Request a quote</a>
+      </div>
+    </div>
+    <a class="power-art" href="/product/sunka-rb6100e" aria-label="View Sunka RB6100E, 6V 10Ah">
+      <span aria-hidden="true">10Ah</span>
+      <img src="/static/images/products/studio/rb6100e.png" alt="Sunka RB6100E sealed lead-acid battery" fetchpriority="high">
+      <small>RB6100E &nbsp; / &nbsp; 6V · 10Ah</small>
+    </a>
+  </div>
+</section>
+<section class="trade-facts">
+  <div class="container">
+    {% for icon, heading, detail in [('battery', 'Since 2014', 'Wholesale supply'), ('monitor', '100+ clients', 'Across India'), ('shield', 'One-year warranty', 'On every battery'), ('file', 'Bulk quotes', 'From 10 pieces')] %}
+    <div><svg class="ui-icon" aria-hidden="true"><use href="/static/images/ui-icons.svg#{{ icon }}"></use></svg><div><strong>{{ heading }}</strong><small>{{ detail }}</small></div></div>
+    {% endfor %}
+  </div>
+</section>
+<section class="container range-block">
+  <div class="trade-label">01 / Applications</div>
+  <div class="range-heading"><h2>Shop by application</h2><a href="/catalog">View full catalog ↗</a></div>
+  <div class="market-links">
+    {% for icon, label, application in [('monitor','UPS backup','UPS Systems'),('sun','Solar storage','Solar & Energy Storage'),('shield','Fire & security','Fire & Security'),('bolt','Emergency lighting','Emergency Lighting'),('battery','All batteries','')] %}
+    <a href="/catalog{% if application %}?application={{ application|urlencode }}{% endif %}">
+      <svg class="ui-icon" aria-hidden="true"><use href="/static/images/ui-icons.svg#{{ icon }}"></use></svg>
+      <strong>{{ label }} <span>↗</span></strong>
+    </a>
+    {% endfor %}
+  </div>
+</section>
+<section class="lineup">
+  <div class="container range-block">
+    <div class="trade-label">02 / Product lineup</div>
+    <div class="range-heading"><h2>Sunka batteries</h2><a href="/catalog">Filter {{ products|length }} models ↗</a></div>
+    {% for voltage, group in products|groupby('voltage') %}
+    <h3 class="series-name">{{ voltage }}V · {{ 'Lithium-ion cells' if group[0].chemistry_code == 'lithium' else 'Sealed lead-acid batteries' }}</h3>
+    <div class="range-cards">
+      {% for item in group %}
+      <a class="range-card" href="/product/{{ item.id }}">
+        <img src="{{ item.catalog_image }}" alt="{{ item.model }}" loading="lazy">
+        <strong>{{ item.model }}</strong>
+        <span>{{ item.voltage }}V &nbsp; / &nbsp; {{ '%g'|format(item.capacity_ah * 1000) ~ ' mAh' if item.chemistry_code == 'lithium' else '%g'|format(item.capacity_ah) ~ ' Ah' }}</span>
+        <b>View specs ↗</b>
+      </a>
+      {% endfor %}
+    </div>
+    {% endfor %}
+  </div>
+</section>
+<section class="trade-help"><div class="container range-heading">
+  <div><h2>Need help choosing?</h2><p>Send us your equipment details and required quantity for a wholesale quote.</p></div>
+  <a class="btn btn-accent" href="/contact">Get a quote ↗</a>
+</div></section>
+{% endblock %}
