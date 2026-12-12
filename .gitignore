@@ -22,3 +22,6 @@ Thumbs.db
 
 # Local image-generation provenance
 studio-assets.json
+
+# Generated GitHub Pages output
+/site/
